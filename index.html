@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="m-0 p-0 min-h-screen w-full bg-orange-800 font-mono">
+    <div class="container flex items-center justify-center min-h-screen w-full gap-10">
+
+        <div class="group cursor-pointer">
+            <h2 class="text-center text-gray-900 text-8xl font-bold bg-transparent group-hover:text-gray-400 transition-colors duration-900 group-hover:drop-shadow-[0_0_20px_rgba(255,140,0,0.9)] drop-shadow-[0_0_15px_rgba(255,140,0,0.7)] animate-[slideInLeft_1.3s_ease-out_forwards]">Calculator</h2>
+           <p class="text-center text-gray-400 text-4xl font-bold group-hover:text-gray-900 transition-colors duration-900 group-hover:drop-shadow-[0_0_15px_rgba(255,140,0,0.7)] drop-shadow-[0_0_20px_rgba(255,140,0,0.9)] animate-[dropIn_0.8s_ease-out_forwards] [animation-delay:1.3s] opacity-0">Fast · Simple · Accurate</p>
+        </div>
+
+        <div class="calculator h-[81vh] w-95 bg-gray-900 rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.7)] animate-[slideInRight_1.4s_ease-out_forwards]">
+
+            
+            <form>
+                <div class="input">
+                    <input type="text" id="textInput" name="displayText" readonly class="w-full h-[16vh] text-gray-300 text-6xl font-bold text-right pl-8 pr-8 outline-0 cursor-default pointer-events-none">
+
+                </div>
+
+                <div class="buttons m-5 flex justify-around items-center text-orange-800 font-bold text-2xl">
+                    <input type="button" value="AC" class="h-13 w-13 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value = '' ">
+                    <input type="button" value="DE" class="h-13 w-13 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value = document.getElementById('textInput').value.slice(0,-1)">
+                    <input type="button" value="." class="h-13 w-13 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '.' ">
+                    <input type="button" value="/" class="h-13 w-13 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '/' ">
+                </div>
+
+                <div class="buttons m-5 flex justify-around items-center text-2xl">
+                    <input type="button" value="7" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '7' ">
+                    <input type="button" value="8" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '8' ">
+                    <input type="button" value="9" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '9' ">
+                    <input type="button" value="*" class="h-13 w-13 text-orange-800 font-bold bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '*' ">
+                </div>
+
+                <div class="buttons m-5 flex justify-around items-center text-2xl">
+                    <input type="button" value="4" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '4' ">
+                    <input type="button" value="5" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '5' ">
+                    <input type="button" value="6" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '6' ">
+                    <input type="button" value="-" class="h-13 w-13 text-orange-800 font-bold bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '-' ">
+                </div>
+
+                <div class="buttons m-5 flex justify-around items-center text-2xl">
+                    <input type="button" value="1" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '1' ">
+                    <input type="button" value="2" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '2' ">
+                    <input type="button" value="3" class="h-13 w-13 text-gray-300 bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '3' ">
+                    <input type="button" value="+" class="h-13 w-13 text-orange-800 font-bold bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="insertOperator('+')">
+                </div>
+
+                <div class="buttons m-5 flex justify-around items-center text-2xl">
+                    <input type="button" value="00" class="h-13 w-13 bg-transparent text-gray-300 rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '00' ">
+                    <input type="button" value="0" class="h-13 w-13 bg-transparent text-gray-300  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="document.getElementById('textInput').value += '0' ">
+                    <input type="button" value="=" class="h-13 w-30.5 text-orange-800  font-bold bg-transparent  rounded-2xl shadow-[-8px_-8px_15px_rgba(255,255,255,0.1),5px_5px_15px_rgba(0,0,0,0.2)] cursor-pointer" onclick="equalTo()">
+                </div>    
+
+                <div id="opInfo" class="flex justify-center items-center  text-[18px] text-orange-800 font-semibold pb-5 opacity-0 transition-opacity duration-200 cursor-default">Operator already entered !</div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

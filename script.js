@@ -1,0 +1,45 @@
+const inputText = document.getElementById('textInput');
+const opInfo = document.getElementById('opInfo');
+
+let hideTimer;
+
+function insertOperator(op) {
+    
+       let insertedValue = inputText.value;
+       let  insertedValueLength = insertedValue.length;
+       let lastChar = insertedValue.charAt(insertedValueLength - 1);
+
+       if(insertedValue === '') return;
+
+       if (lastChar == '+' || lastChar == '-' || lastChar == '*' || lastChar == '/') {
+         opInfo.classList.remove('opacity-0');
+
+         clearTimeout(hideTimer);
+
+         hideTimer = setTimeout(() => {
+            opInfo.classList.add('opacity-0');
+         },2000);
+
+        }else{
+        opInfo.classList.add('opacity-0');
+        inputText.value += op;
+       }
+    
+}
+
+function equalTo(){
+    if (inputText.value === '') {
+        inputText.value = '';
+    }else{
+        inputText.value = eval(inputText.value);
+    }
+}
+
+// const myName = "Ram";
+// console.log(myName);
+
+// const lastChar = myName.charAt(myName.length - 1)
+// console.log(lastChar);
+
+// let insertedValue = inputText.value;
+// console.log(insertedValue);
