@@ -3,6 +3,22 @@ const opInfo = document.getElementById('opInfo');
 
 let hideTimer;
 
+function adjustFontSize() {
+    const maxChars = 9;
+    const baseSize = 4;   // rem (≈ text-6xl)
+    const minSize = 1.8;  // smallest readable size
+
+    const length = inputText.value.length;
+
+    if (length <= maxChars) {
+        inputText.style.fontSize = `${baseSize}rem`;
+    } else {
+        const scale = baseSize - (length - maxChars) * 0.25;
+        inputText.style.fontSize = `${Math.max(scale, minSize)}rem`;
+    }
+}
+
+
 function insertOperator(op) {
     
        let insertedValue = inputText.value;
@@ -23,6 +39,7 @@ function insertOperator(op) {
         }else{
         opInfo.classList.add('opacity-0');
         inputText.value += op;
+        adjustFontSize();
        }
     
 }
@@ -32,6 +49,7 @@ function equalTo(){
         inputText.value = '';
     }else{
         inputText.value = eval(inputText.value);
+        adjustFontSize();
     }
 }
 
