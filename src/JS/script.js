@@ -4,9 +4,9 @@ const opInfo = document.getElementById('opInfo');
 let hideTimer;
 
 function adjustFontSize() {
-    const maxChars = 9;
-    const baseSize = 4;   // rem (≈ text-6xl)
-    const minSize = 1.8;  // smallest readable size
+    const maxChars = 8;
+    const baseSize = 4;   
+    const minSize = 1.8;  
 
     const length = inputText.value.length;
 
